@@ -1,0 +1,19 @@
+Harmony Racing 96 号 · 富士樱花 v1.2
+Ferrari 296 GT3（2023）｜GT World Challenge Asia 2026 富士站｜Silver
+
+将 ZIP 内的 Customs 文件夹合并到“文档\Assetto Corsa Competizione”中。
+进入单个玩家 → 车队 → Ferrari 296 GT3 (2023) → Harmony Racing → 96。
+游戏首次读取 4K 贴图时会生成展厅缓存。自定义编辑器的「设计」应为 1，以保留赛事款 96 / ROWE 小横号牌。
+
+贴图为 4096 × 4096。工程内另附 16 层 PSD、摄影参考和 ACC 实机截图。项目以固定的赛车标识连接 Cars 与 Liveries，文件名末尾的 v10 沿用于 v1.2。
+实车轮圈在气门嘴所在的两根辐条之间有粉色短贴。游戏版的轮圈基色为黑、点缀设为 282；实机未能还原这一小段贴纸的位置和形状。风挡使用游戏的 Ferrari 横幅，玻璃上的亮黄色 96 仍有差异。尾翼上表面部分图形按可见照片近似重建。v1.2 收回后翼子板标志，尾部内侧恢复深蓝，并按后方实拍收短尾部色条。
+
+赛事原型与成绩
+https://www.gt-world-challenge-asia.com/results/2026/fuji-international-speedway/race-1
+车队富士照片（第 8 张为静止前轮）
+https://www.instagram.com/p/DapQLFekvYu/?img_index=8
+GTWorld 第一场官方集锦
+https://www.youtube.com/watch?v=u0mc_eUrwXk
+
+
+卸载时只删除本涂装的 Customs/Cars/harmony_96_fuji_sakura_2026_v10.json 和 Customs/Liveries/harmony_96_fuji_sakura_2026_v10/ 文件夹。
